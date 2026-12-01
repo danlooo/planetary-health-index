@@ -1,5 +1,5 @@
 # Use the official tidyverse image as the base image
-FROM rocker/geospatial:4.3.3
+FROM rocker/geospatial:4.6.2
 
 # Install dependencies
 RUN apt-get update && apt-get install -y \

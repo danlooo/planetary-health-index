@@ -1,7 +1,5 @@
 #!/usr/bin/env Rscript
 
-options(repos = c(CRAN = "https://packagemanager.rstudio.com/all/__linux__/jammy/latest"))
-
 install.packages(c(
     "bslib",
     "crew",
